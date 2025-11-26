@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManager", "StudentManager\StudentManager.csproj", "{28035B75-DD63-4757-9783-9F5A98B58610}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginDemo", "LoginDemo\LoginDemo.csproj", "{6AAA63FF-FCFA-4057-92EF-51F9C6002E8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28035B75-DD63-4757-9783-9F5A98B58610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28035B75-DD63-4757-9783-9F5A98B58610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28035B75-DD63-4757-9783-9F5A98B58610}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28035B75-DD63-4757-9783-9F5A98B58610}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AAA63FF-FCFA-4057-92EF-51F9C6002E8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AAA63FF-FCFA-4057-92EF-51F9C6002E8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AAA63FF-FCFA-4057-92EF-51F9C6002E8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AAA63FF-FCFA-4057-92EF-51F9C6002E8F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D13BBCB4-60D3-40CE-A73B-F92D85353DD8}
+	EndGlobalSection
+EndGlobal
